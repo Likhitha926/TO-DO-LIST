@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LANDING PAGE -->
+    <div id="landing">
+        <h1>📝 To-Do Application</h1>
+        <p>Organize your tasks efficiently</p>
+        <button onclick="goToAuth()">Get Started</button>
+    </div>
+
+    <!-- AUTH PAGE -->
+    <div id="auth" style="display:none;">
+        <h2>Login / Signup</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="signup()">Sign Up</button>
+        <button onclick="login()">Login</button>
+        <button class="secondary" onclick="goToLanding()">Back</button>
+    </div>
+
+    <!-- TODO DASHBOARD -->
+    <div id="todoApp" style="display:none;">
+        <h2 id="welcome"></h2>
+
+        <div class="controls">
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <input type="date" id="dueDate">
+            <select id="category">
+                <option>Work</option>
+                <option>Personal</option>
+                <option>Study</option>
+            </select>
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <input type="text" id="search" placeholder="Search tasks" onkeyup="loadTasks()">
+
+        <ul id="taskList"></ul>
+
+        <button class="danger" onclick="clearCompleted()">Clear Completed</button>
+        <button class="danger" onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

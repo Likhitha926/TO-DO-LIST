@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.container {
+    width: 460px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 4px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+.secondary {
+    background: #95a5a6;
+}
+
+.danger {
+    background: #e74c3c;
+}
+
+.controls {
+    display: grid;
+    gap: 6px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+li {
+    background: #f1f1f1;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 4px;
+}
+
+li label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    cursor: pointer;
+}
+
+li input[type="checkbox"] {
+    cursor: pointer;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.category {
+    font-size: 12px;
+    color: #555;
+}
